@@ -65,3 +65,7 @@ dsh plugin --profile web add ./dsh-chat-width-0.1.0.tgz
 
 profile `package.json` 的 `dsh.profile.bundles` 加入 `@zink_ning/dsh-chat-width`，依赖用 `link:` 指向本目录；
 或使用 dev_install_package 热装（junction + loader.create，免重启）。
+
+## License
+
+[MIT](LICENSE) © zink-ning (zink_ning)
