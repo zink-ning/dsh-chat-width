@@ -36,7 +36,32 @@ chat-width:
 - `lib/index.js` — Node half：注册 `chat-width` settings namespace + loopback 桥接路由。
 - `lib/client.js` — 浏览器 half：宽度控制器 + 设置 Tab（官方 slots 通道）。
 
-## 装配
+## 安装 / 下载
 
-profile `package.json` 的 `dsh.profile.bundles` 加入 `dsh-chat-width`，依赖用 `link:` 指向本目录；
+### 从 npm 安装（推荐）
+
+```bash
+dsh plugin --profile web add @zink-ning/dsh-chat-width
+```
+
+也可以手动安装依赖并装配：
+
+```bash
+npm install @zink-ning/dsh-chat-width
+```
+
+然后在 profile 的 `package.json` 中把 `@zink-ning/dsh-chat-width` 加入 `dsh.profile.bundles`。
+
+### 从 GitHub Release 下载
+
+到 [Releases](https://github.com/zink-ning/dsh-chat-width/releases) 下载
+`dsh-chat-width-0.1.0.tgz`，然后安装：
+
+```bash
+dsh plugin --profile web add ./dsh-chat-width-0.1.0.tgz
+```
+
+### 本地开发 / 热装
+
+profile `package.json` 的 `dsh.profile.bundles` 加入 `@zink-ning/dsh-chat-width`，依赖用 `link:` 指向本目录；
 或使用 dev_install_package 热装（junction + loader.create，免重启）。
