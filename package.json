@@ -1,5 +1,5 @@
 {
-  "name": "@zink-ning/dsh-chat-width",
+  "name": "@zink_ning/dsh-chat-width",
   "description": "对话区宽度调节——加宽/收窄聊天内容区与用户气泡，滑块配置即时生效（自渲染 DOM，官方 client 通道）",
   "version": "0.1.0",
   "type": "module",
