@@ -1,0 +1,4 @@
+# dsh-chat-width bundle：挂 Node half（settings namespace 注册 + loopback 配置桥接），行为主体在 client
+- insert:
+    - id: dsh-chat-width
+      name: 'dsh-chat-width'
