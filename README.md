@@ -55,7 +55,7 @@ npm install @zink-ning-lkr/dsh-chat-width
 
 ### 从 GitHub Release 下载
 
-到 [Releases](https://github.com/zink-ning/dsh-chat-width/releases) 下载
+到 [Releases](https://github.com/zink-ning-lkr/dsh-chat-width/releases) 下载
 当前版本的 `zink-ning-lkr-dsh-chat-width-<版本号>.tgz`，然后安装：
 
 ```bash
@@ -63,7 +63,7 @@ dsh plugin --profile web add ./zink-ning-lkr-dsh-chat-width-<版本号>.tgz
 ```
 
 例如 v0.2.0 直链：
-`https://github.com/zink-ning/dsh-chat-width/releases/download/v0.2.0/zink-ning-lkr-dsh-chat-width-0.2.0.tgz`
+`https://github.com/zink-ning-lkr/dsh-chat-width/releases/download/v0.2.0/zink-ning-lkr-dsh-chat-width-0.2.0.tgz`
 
 ### 本地构建
 
