@@ -42,37 +42,40 @@ chat-width:
 ### 从 npm 安装（推荐）
 
 ```bash
-dsh plugin --profile web add @zink_ning/dsh-chat-width
+dsh plugin --profile web add @zink-ning-lkr/dsh-chat-width
 ```
 
 也可以手动安装依赖并装配：
 
 ```bash
-npm install @zink_ning/dsh-chat-width
+npm install @zink-ning-lkr/dsh-chat-width
 ```
 
-然后在 profile 的 `package.json` 中把 `@zink_ning/dsh-chat-width` 加入 `dsh.profile.bundles`。
+然后在 profile 的 `package.json` 中把 `@zink-ning-lkr/dsh-chat-width` 加入 `dsh.profile.bundles`。
 
 ### 从 GitHub Release 下载
 
 到 [Releases](https://github.com/zink-ning/dsh-chat-width/releases) 下载
-当前版本的 `dsh-chat-width-<版本号>.tgz`，然后安装：
+当前版本的 `zink-ning-lkr-dsh-chat-width-<版本号>.tgz`，然后安装：
 
 ```bash
-dsh plugin --profile web add ./dsh-chat-width-<版本号>.tgz
+dsh plugin --profile web add ./zink-ning-lkr-dsh-chat-width-<版本号>.tgz
 ```
+
+例如 v0.2.0 直链：
+`https://github.com/zink-ning/dsh-chat-width/releases/download/v0.2.0/zink-ning-lkr-dsh-chat-width-0.2.0.tgz`
 
 ### 本地构建
 
 ```bash
-bash scripts/build.sh   # 校验双 half 语法，产出 dsh-chat-width-<version>.tgz
+bash scripts/build.sh   # 校验双 half 语法，产出 zink-ning-lkr-dsh-chat-width-<version>.tgz
 ```
 
 或直接使用开发台的插件生产线（dev_build_plugin 构建、dev_release_plugin 发 GitHub Release）。
 
 ### 本地开发 / 热装
 
-profile `package.json` 的 `dsh.profile.bundles` 加入 `@zink_ning/dsh-chat-width`，依赖用 `link:` 指向本目录；
+profile `package.json` 的 `dsh.profile.bundles` 加入 `@zink-ning-lkr/dsh-chat-width`，依赖用 `link:` 指向本目录；
 或使用 dev_install_package 热装（junction + loader.create，免重启）。
 
 ## License
